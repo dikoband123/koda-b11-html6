@@ -29,6 +29,6 @@ With the code above, we can see that the position changes when the screen size i
 
 ## Result
 
-I will show the final result in the following video, in the event that the screen is resized:
+I will show the final result in the following video, in the event that the screen is resized. Click the image below to display the video:
 
 [![Tonton Video](thumbnail.png)](result.mp4)
