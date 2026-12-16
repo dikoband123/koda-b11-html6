@@ -31,4 +31,4 @@ With the code above, we can see that the position changes when the screen size i
 
 I will show the final result in the following video, in the event that the screen is resized:
 
-<video controls src="result.mp4" title="Title"></video>
+[![Tonton Video](thumbnail.png)](result.mp4)
