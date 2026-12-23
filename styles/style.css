@@ -1,36 +1,122 @@
 body {
   margin: 0;
-  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-  background-color: rgb(0, 119, 255);
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: white;
 }
 
-div {
-  position: relative;
-  background-color: black;
-  height: 60px;
-  text-align: center;
-  padding-top: 20px;
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 2px 30px;
+  color: black;
+}
+
+.left-section {
+  display: flex;
+  align-items: center;
+  height: 50px;
+  margin-left: 20px;
+}
+
+.logo {
+  font-size: 24px;
+}
+
+span {
+  color: #7953ff;
+}
+
+.navbar {
+  margin-right: 100px;
+  width: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
 button {
   background: none;
-  color: white;
+  color: black;
   border: none;
-  font-size: 20px;
+  font-size: 14px;
+  font-weight: 600;
   cursor: pointer;
-  margin: 0 25px;
 }
 
-.with-border {
-  background-color: rgb(0, 119, 255);
-  padding: 4px 7px;
-  padding-bottom: 8px;
-  border-radius: 10px;
+button:hover {
+  color: #7953ff;
+}
+
+.home-button {
+  color: #7953ff;
+  margin-bottom: -1.9px;
+  align-self: flex-end;
+  border-bottom: 3px solid #7953ff;
+  padding-bottom: 15px;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+}
+
+.shop-button {
+  font-weight: 400;
+  color: white;
+  background-color: #7048FF;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main>div {
+  width: 900px;
+  margin-top: 20px;
+  padding-left: 18px;
+  border-radius: 8px;
+  background-color: #001f4e;
+}
+
+.main>div>p {
+  width: 800px;
+  font-size: 17px;
+  line-height: 24px;
+}
+
+.background {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  object-position: 0 -110px;
+}
+
+.image-container {
+  margin-left: -10px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.dragon {
+  width: 97.5%;
+  height: 400px;
+  object-fit: cover;
 }
 
 @media(width < 768px) {
+  .navbar {
+    flex-direction: column;
+  }
+
   div {
-    position: fixed;
     top: 0;
     height: 100%;
     padding-top: 10px;
@@ -39,7 +125,6 @@ button {
   }
 
   button {
-    display: block;
     text-align: center;
     margin-bottom: 80px;
   }
